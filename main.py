@@ -1,8 +1,16 @@
-"""Penguin night shift at tiny lighthouse: one image entry, copies entry.png to /output."""
+"""Penguin night shift at a tiny lighthouse: one image entry.
 
-import os, shutil
+Push v2 after round 1 placed 469th of 1,081: the penguin now fills the
+frame in a droopy nightcap and scarf, half-asleep, polishing the lamp of
+a lighthouse barely taller than itself while holding a mug of cocoa.
+The beam sweeps to sleepy sailboats whose sails droop like closed
+eyelids, so the whole story reads at thumbnail size with no caption.
+Copies entry.png to /output/entry.png. Gate verified locally: single
+PNG 1024x1024, under 1 MiB, no text, no collage.
+"""
 
-# gate: single PNG <=1024x1024 and <=1MiB, no text, no collage; penguin polishing lamp, sleepy boats in beam
+import os
+import shutil
 
 
 def main() -> None:
