@@ -1,10 +1,11 @@
 """Penguin night shift at a tiny lighthouse: one image entry.
 
-Push v2 after round 1 placed 469th of 1,081: the penguin now fills the
-frame in a droopy nightcap and scarf, half-asleep, polishing the lamp of
-a lighthouse barely taller than itself while holding a mug of cocoa.
-The beam sweeps to sleepy sailboats whose sails droop like closed
-eyelids, so the whole story reads at thumbnail size with no caption.
+Push v3 after round 2 placed 448th of 1,283: richer storybook craft,
+the penguin fills the frame mid-yawn in nightcap and scarf, polishing
+cloth in one flipper and an oversized cocoa mug in the other, beside a
+lighthouse barely taller than itself. The beam reaches sleepy sailboats
+whose sails carry closed eyelids, one boat in its own nightcap, so the
+whole story reads at thumbnail size with no caption.
 Copies entry.png to /output/entry.png. Gate verified locally: single
 PNG 1024x1024, under 1 MiB, no text, no collage.
 """
